@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Happy New Year 2026 — Pastor JU Joe</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --card-width: 1200px;
+    --card-height: 700px;
+    --paper: #fffaf6;
+    --accent: #b11f2b; /* deep red like sample */
+    --muted: #8b5e61;
+    --shadow: 0 10px 30px rgba(0,0,0,0.12);
+  }
+
+  html,body{height:100%;margin:0;font-family: 'Lora', Georgia, serif;background: linear-gradient(180deg,#fff 0%,#fff7f5 100%);}
+
+  .stage{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px;}
+
+  .card{width:var(--card-width);height:var(--card-height);background:var(--paper);border-radius:18px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;overflow:hidden;position:relative;}
+
+  /* floral overlay from sample image */
+  .card::before{
+    content:"";
+    position:absolute;
+    left:-10%;
+    top:-6%;
+    width:60%;
+    height:55%;
+    background-image:url('sample4.jpg');
+    background-size:cover;
+    background-position:center;
+    opacity:0.95;
+    transform:rotate(-8deg) scale(1.05);
+    filter: saturate(0.9) brightness(1.03);
+    pointer-events:none;
+  }
+
+  .left, .right{padding:80px;display:flex;flex-direction:column;justify-content:center;z-index:2;}
+
+  .left{padding-left:120px;padding-right:60px;align-items:flex-start;}
+  .left .quote{font-size:30px;line-height:1.45;color:#512324;max-width:520px;text-align:left;font-style:italic;}
+  .left .ref{margin-top:18px;font-size:16px;color:var(--muted);font-weight:700;}
+
+  .right{align-items:center;text-align:center;padding-left:60px;padding-right:120px;}
+  .right .message{font-size:28px;line-height:1.5;color:#36221f;max-width:520px;margin:0 auto;margin-bottom:26px;}
+  .right .wish{font-family:'Great Vibes', cursive; font-size:48px;margin-top:10px;color:var(--accent);}
+  .right .sender{margin-top:14px;font-size:18px;color:#3b2a2a;font-weight:600;}
+
+  /* small accent underline */
+  .wish::after{content:"";display:block;height:6px;width:160px;margin:12px auto 0;border-radius:6px;background:linear-gradient(90deg, rgba(177,31,43,0.95), rgba(200,88,96,0.9));}
+
+  /* responsive */
+  @media (max-width:1000px){
+    .card{width:92%;grid-template-columns:1fr;align-items:stretch;height:auto;padding-bottom:40px;min-height:520px;}
+    .card::before{display:none;}
+    .left, .right{padding:40px;}
+    .right .wish{font-size:36px;}
+  }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="card" role="article" aria-label="New Year card">
+      <div class="left" aria-hidden="false">
+        <div class="quote">"It is of the Lord's mercies that we are not consumed..."</div>
+        <div class="ref">— Lamentations 3:23</div>
+      </div>
+
+      <div class="right" aria-hidden="false">
+        <div class="message">Praying that God walks with you in the new year. Walk with Him too.</div>
+        <div class="wish">Happy New Year, 2026!</div>
+        <div class="sender">With love, Pastor J.M Ukegbu & Family.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
